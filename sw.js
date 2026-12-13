@@ -7,9 +7,9 @@
    a versioned asset request when the version in the URL is this worker's build,
    and it deletes every other cache on activate. So the worst case is a failed
    request, never a fresh shell running old code. */
-const CACHE = 'wasl-e0564d6ed7';
-const BUILD = 'e0564d6ed7';
-const ASSETS = ["./", "./NotoSansArabic-Bold-KFENKI76.ttf", "./NotoSansArabic-Regular-2CVCRAMG.ttf", "./app.css?v=e0564d6ed7", "./app.js?v=e0564d6ed7", "./audio/engine-loop.mp3", "./audio/engine-start.mp3", "./cars/sedan.glb", "./cars/van.glb", "./icons/apple-touch-icon.png", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./index.html", "./manifest.webmanifest", "./tex/brick_col.jpg", "./tex/brick_nrm.jpg", "./tex/brick_rgh.jpg", "./tex/concrete_col.jpg", "./tex/concrete_nrm.jpg", "./tex/concrete_rgh.jpg", "./tex/plaster_g_col.jpg", "./tex/plaster_g_nrm.jpg", "./tex/plaster_g_rgh.jpg", "./tex/plaster_y_col.jpg", "./tex/plaster_y_nrm.jpg", "./tex/plaster_y_rgh.jpg", "./tex/road_col.jpg", "./tex/road_nrm.jpg", "./tex/road_rgh.jpg", "./tex/stucco_col.jpg", "./tex/stucco_nrm.jpg", "./tex/stucco_rgh.jpg", "./tex/walk_col.jpg", "./tex/walk_nrm.jpg", "./tex/walk_rgh.jpg"];
+const CACHE = 'wasl-aa06c8d7d5';
+const BUILD = 'aa06c8d7d5';
+const ASSETS = ["./", "./NotoSansArabic-Bold-KFENKI76.ttf", "./NotoSansArabic-Regular-2CVCRAMG.ttf", "./app.css?v=aa06c8d7d5", "./app.js?v=aa06c8d7d5", "./audio/engine-loop.mp3", "./audio/engine-start.mp3", "./cars/sedan.glb", "./cars/van.glb", "./icons/apple-touch-icon.png", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./index.html", "./manifest.webmanifest", "./sky/sky.jpg", "./tex/brick_col.jpg", "./tex/brick_nrm.jpg", "./tex/brick_rgh.jpg", "./tex/concrete_col.jpg", "./tex/concrete_nrm.jpg", "./tex/concrete_rgh.jpg", "./tex/plaster_g_col.jpg", "./tex/plaster_g_nrm.jpg", "./tex/plaster_g_rgh.jpg", "./tex/plaster_y_col.jpg", "./tex/plaster_y_nrm.jpg", "./tex/plaster_y_rgh.jpg", "./tex/road_col.jpg", "./tex/road_nrm.jpg", "./tex/road_rgh.jpg", "./tex/stucco_col.jpg", "./tex/stucco_nrm.jpg", "./tex/stucco_rgh.jpg", "./tex/walk_col.jpg", "./tex/walk_nrm.jpg", "./tex/walk_rgh.jpg"];
 
 self.addEventListener('install', (event) => {
     event.waitUntil(
